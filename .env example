@@ -1,0 +1,6 @@
+# Salin menjadi .env.local lalu isi dari Supabase > Project Settings > API
+NEXT_PUBLIC_SUPABASE_URL=https://xxxxxxxx.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...
+# Hanya dipakai di server (Phase 7: AI). JANGAN diberi awalan NEXT_PUBLIC_.
+# SUPABASE_SERVICE_ROLE_KEY=
+# OPENAI_API_KEY=
